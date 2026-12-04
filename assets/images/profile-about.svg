@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" fill="none">
+  <rect width="400" height="420" rx="20" fill="#0B1210"/>
+  <rect x="24" y="24" width="352" height="372" rx="16" stroke="#B6FF00" stroke-opacity="0.25" stroke-dasharray="6 6"/>
+  <circle cx="200" cy="150" r="54" fill="#15241E" stroke="#B6FF00" stroke-width="2"/>
+  <path d="M116 325C116 268 154 232 200 232C246 232 284 268 284 325V365H116V325Z" fill="#15241E" stroke="#B6FF00" stroke-width="2"/>
+  <text x="200" y="159" text-anchor="middle" fill="#B6FF00" font-family="sans-serif" font-size="30" font-weight="700">MA</text>
+  <text x="200" y="390" text-anchor="middle" fill="#9AA8A1" font-family="monospace" font-size="12">Muhammad Azlan • Flutter Dev</text>
+</svg>

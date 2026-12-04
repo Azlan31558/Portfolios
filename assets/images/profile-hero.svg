@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" fill="none">
+  <rect width="400" height="440" rx="24" fill="#0B1210"/>
+  <circle cx="200" cy="170" r="110" fill="url(#glow)" fill-opacity="0.35"/>
+  <circle cx="200" cy="155" r="56" fill="#15241E" stroke="#B6FF00" stroke-width="2"/>
+  <path d="M110 340C110 278 150 240 200 240C250 240 290 278 290 340V390H110V340Z" fill="#15241E" stroke="#B6FF00" stroke-width="2"/>
+  <text x="200" y="164" text-anchor="middle" fill="#B6FF00" font-family="sans-serif" font-size="32" font-weight="700">MA</text>
+  <text x="200" y="420" text-anchor="middle" fill="#9AA8A1" font-family="monospace" font-size="12">Replace with your profile photo</text>
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 170) rotate(90) scale(110)">
+      <stop stop-color="#B6FF00"/>
+      <stop offset="1" stop-color="#B6FF00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
